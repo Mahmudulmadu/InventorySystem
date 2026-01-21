@@ -103,8 +103,8 @@ namespace InventorySystem.Pages.SalesOrders
                 return Page();
             }
 
-            // Generate order number
-            SalesOrder.OrderNumber = $"SO-{DateTime.Now:yyyyMMdd}-{Guid.NewGuid().ToString().Substring(0, 8).ToUpper()}";
+            //// Generate order number
+            //SalesOrder.OrderNumber = $"SO-{DateTime.Now:yyyyMMdd}-{Guid.NewGuid().ToString().Substring(0, 8).ToUpper()}";
 
             // Calculate total amount
             SalesOrder.TotalAmount = items.Sum(i => i.TotalPrice);
